@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -170,7 +170,13 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/blog/christmas-wedding-decorations-cost</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aiweddingcalc.com/blog/christmas-wedding-favors-cost</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -626,7 +632,7 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/tools/wedding-favor-cost-calculator</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
