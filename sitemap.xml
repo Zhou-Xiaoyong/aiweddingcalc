@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/blog/average-wedding-dress-cost-2026</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -177,6 +177,12 @@
   <url>
     <loc>https://aiweddingcalc.com/blog/christmas-wedding-decorations-cost</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aiweddingcalc.com/blog/christmas-wedding-dress-emergency-alterations</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -638,13 +644,13 @@
   </url>
   <url>
     <loc>https://aiweddingcalc.com/tools/wedding-dress-budget-calculator</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aiweddingcalc.com/tools/wedding-emergency-fund-calculator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
